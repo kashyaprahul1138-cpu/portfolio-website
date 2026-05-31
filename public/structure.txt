@@ -1,0 +1,30 @@
+Rahul Kashyap S B - Next.js Portfolio Website Structure
+======================================================
+
+.
+├── .github/
+│   └── workflows/
+│       └── deploy.yml            # CI/CD deployment pipeline configuration
+├── public/
+│   ├── assets/
+│   │   ├── banner.png            # Main dashboard header graphic
+│   │   └── profile.jpg           # Rahul Kashyap S B profile image
+│   └── structure.txt             # Project folder layout map (this file)
+├── src/
+│   ├── app/
+│   │   ├── favicon.ico
+│   │   ├── globals.css           # Custom styles (glassmorphism details)
+│   │   ├── layout.tsx            # HTML Root wrapper with SEO metadata
+│   │   └── page.tsx              # Core landing screen with project grids
+│   ├── components/
+│   │   ├── can-decoder.tsx       # Live CAN-FD bus hex decoder component
+│   │   ├── navbar.tsx            # Sticky navigation header
+│   │   ├── project-card.tsx      # Hover-animated cards with custom tags
+│   │   └── wave-simulator.tsx    # Canvas signal generator widget
+│   └── hooks/
+│       └── use-media-query.ts    # Custom device width listener Hook
+├── tsconfig.json                 # TypeScript compiler configuration parameters
+├── tailwind.config.ts            # Style theme configurations & extend properties
+├── package.json                  # Scripts (dev, build, start, lint) & dependencies
+├── next.config.ts                # Next.js specific engine properties
+└── README.md                     # Comprehensive installation and setup guide
